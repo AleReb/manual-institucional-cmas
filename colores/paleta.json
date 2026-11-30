@@ -1,0 +1,22 @@
+{
+  "principales": {
+    "verde":        { "hex": "#72C593", "rgb": [114, 197, 147], "cmyk_aprox": [42, 0, 25, 23] },
+    "azul-marino":  { "hex": "#1D2540", "rgb": [29, 37, 64],    "cmyk_aprox": [55, 42, 0, 75] }
+  },
+  "apoyo": {
+    "pizarra":      { "hex": "#3D465B", "rgb": [61, 70, 91],    "cmyk_aprox": [33, 23, 0, 64] },
+    "verde-niebla": { "hex": "#EEF7F1", "rgb": [238, 247, 241], "cmyk_aprox": [4, 0, 2, 3] },
+    "gris-texto":   { "hex": "#585C5D", "rgb": [88, 92, 93],    "cmyk_aprox": [5, 1, 0, 64] },
+    "blanco":       { "hex": "#FFFFFF", "rgb": [255, 255, 255], "cmyk_aprox": [0, 0, 0, 0] },
+    "verde-texto":  { "hex": "#2B7349", "rgb": [43, 115, 73],   "cmyk_aprox": [63, 0, 37, 55] }
+  },
+  "acentos": {
+    "verde-menta":  { "hex": "#54F29E", "rgb": [84, 242, 158] },
+    "verde-bosque": { "hex": "#3DAB6C", "rgb": [61, 171, 108] },
+    "violeta":      { "hex": "#8552C9", "rgb": [133, 82, 201] }
+  },
+  "producto": {
+    "hiri-mini":    { "hex": "#F4762A", "rgb": [244, 118, 42] },
+    "hiri-pro":     { "hex": "#8C8E90", "rgb": [140, 142, 144] }
+  }
+}

@@ -1,0 +1,22 @@
+/* Paleta institucional — ver colores/README.md para reglas de uso y contraste */
+:root {
+  /* Principales */
+  --color-verde: #72C593; /* Verde C+ */
+  --color-azul-marino: #1D2540;
+
+  /* Apoyo */
+  --color-pizarra: #3D465B;
+  --color-verde-niebla: #EEF7F1;
+  --color-gris-texto: #585C5D;
+  --color-blanco: #FFFFFF;
+  --color-verde-texto: #2B7349; /* verde apto para texto sobre fondo claro (5,8:1) */
+
+  /* Acentos (digital / láminas) */
+  --color-verde-menta: #54F29E;
+  --color-verde-bosque: #3DAB6C;
+  --color-violeta: #8552C9;
+
+  /* Producto */
+  --color-hiri-mini: #F4762A;
+  --color-hiri-pro: #8C8E90;
+}

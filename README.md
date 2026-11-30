@@ -10,8 +10,8 @@ Reunir en un solo lugar, versionado y fácil de consultar, todas las normas que 
 
 | Sección | Descripción | Estado |
 |---|---|---|
-| **Colores** | Paleta principal y secundaria con valores HEX, RGB, CMYK y Pantone; combinaciones permitidas y contraste accesible | Pendiente |
-| **Logotipo** | Versiones del logo, área de resguardo, tamaños mínimos, usos correctos e incorrectos | Pendiente |
+| [**Colores**](colores/README.md) | Paleta principal y secundaria con valores HEX, RGB, CMYK y Pantone; combinaciones permitidas y contraste accesible | Borrador (falta Pantone) |
+| [**Logotipo**](logotipo/README.md) | Versiones del logo, área de resguardo, tamaños mínimos, usos correctos e incorrectos | Borrador |
 | **Tipografía** | Familias tipográficas, jerarquías y tamaños recomendados | Pendiente |
 | **Aplicaciones** | Plantillas y ejemplos: presentaciones, documentos, redes sociales, firmas de correo, señalética | Pendiente |
 | **Manuales** | Manuales de uso y procedimientos institucionales | Pendiente |
@@ -26,6 +26,7 @@ manual-institucional-cmas/
 ├── tipografia/       # Familias tipográficas y jerarquías
 ├── aplicaciones/     # Plantillas y ejemplos de uso
 ├── manuales/         # Manuales institucionales y de procedimientos
+├── referentes/       # Piezas existentes (logo, fuentes, brochures, guías) usadas como fuente
 └── assets/           # Imágenes y recursos de apoyo
 ```
 
