@@ -16,7 +16,7 @@ El logotipo es una **firma compartida** formada por tres partes:
 
 1. **Marca UDD**: el símbolo UDD con «Universidad del Desarrollo» debajo.
 2. **Separador**: una línea vertical fina que ocupa toda la altura de la firma.
-3. **Isotipo y nombre**: el isotipo (tres formas redondeadas con un «+») y el nombre del centro en tres líneas. La segunda línea, «Tecnologías para la Sociedad», va en negrita.
+3. **Isotipo y nombre**: el isotipo de **C+** (tres formas redondeadas con un «+») y el nombre del centro, «Centro de Investigación en Tecnologías para la Sociedad», en tres líneas junto a «Facultad de Ingeniería». La segunda línea, «Tecnologías para la Sociedad», va en negrita.
 
 Las partes no se reordenan, no cambian de proporción entre sí y no se separan, salvo en el caso del isotipo independiente (sección 4).
 
@@ -83,7 +83,6 @@ Si la firma completa debe ir por debajo de su tamaño mínimo, como en el pie de
 
 ## 8. Pendientes
 
-- [ ] Confirmar el nombre oficial del centro que acompaña al isotipo y su relación con la sigla CMAS.
-- [ ] Obtener los archivos maestros en PDF o AI con colores Pantone y CMYK definidos.
+- [ ] Obtener los archivos maestros en PDF o AI con colores CMYK definidos (la institución no usa Pantone).
 - [ ] Definir la versión reducida (isotipo + UDD) como archivo independiente.
 - [ ] Exportar los PNG en los tamaños más usados: redes, firma de correo y presentaciones.

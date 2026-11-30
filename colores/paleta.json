@@ -8,7 +8,8 @@
     "verde-niebla": { "hex": "#EEF7F1", "rgb": [238, 247, 241], "cmyk_aprox": [4, 0, 2, 3] },
     "gris-texto":   { "hex": "#585C5D", "rgb": [88, 92, 93],    "cmyk_aprox": [5, 1, 0, 64] },
     "blanco":       { "hex": "#FFFFFF", "rgb": [255, 255, 255], "cmyk_aprox": [0, 0, 0, 0] },
-    "verde-texto":  { "hex": "#2B7349", "rgb": [43, 115, 73],   "cmyk_aprox": [63, 0, 37, 55] }
+    "verde-texto":   { "hex": "#347D51", "rgb": [52, 125, 81],  "cmyk_aprox": [58, 0, 35, 51] },
+    "verde-titular": { "hex": "#419D66", "rgb": [65, 157, 102], "cmyk_aprox": [59, 0, 35, 38] }
   },
   "acentos": {
     "verde-menta":  { "hex": "#54F29E", "rgb": [84, 242, 158] },

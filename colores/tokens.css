@@ -9,7 +9,8 @@
   --color-verde-niebla: #EEF7F1;
   --color-gris-texto: #585C5D;
   --color-blanco: #FFFFFF;
-  --color-verde-texto: #2B7349; /* verde apto para texto sobre fondo claro (5,8:1) */
+  --color-verde-texto: #347D51;   /* texto verde sobre fondo claro y bandas con texto blanco (5,0:1) */
+  --color-verde-titular: #419D66; /* solo titulares grandes sobre fondo claro (3,4:1) */
 
   /* Acentos (digital / láminas) */
   --color-verde-menta: #54F29E;
