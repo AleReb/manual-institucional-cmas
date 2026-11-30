@@ -19,7 +19,7 @@ Reunir en un solo lugar, versionado y fácil de consultar, todas las normas que 
 ## Estructura
 
 ```
-manual-institucional-cmas/
+manual-institucional-c+/
 ├── README.md
 ├── colores/          # Paleta y tokens de color (HEX, RGB, CMYK)
 ├── logotipo/         # Archivos del logo (SVG) y reglas de uso
